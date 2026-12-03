@@ -3,16 +3,7 @@
 from dataclasses import dataclass
 from typing import Optional
 
-
-@dataclass
-class Material:
-    """Material properties for structural components."""
-    strength: float  # Maximum stress in MPa (N/mm²)
-    density: float  # Density in kg/m³
-    elasticity: float  # Young's modulus in GPa
-    
-    def __str__(self):
-        return f"Material(strength={self.strength}, density={self.density}, elasticity={self.elasticity})"
+from .material import Material
 
 
 class Pier:

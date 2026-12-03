@@ -4,6 +4,8 @@ from dataclasses import dataclass
 from typing import List, Optional, Tuple
 import math
 
+from .material import Material
+
 
 @dataclass
 class TrussNode:
@@ -29,17 +31,6 @@ class TrussNode:
     
     def __str__(self) -> str:
         return f"Node(x={self.x}, y={self.y})"
-
-
-@dataclass
-class Material:
-    """Material properties for truss elements."""
-    strength: float  # Yield strength in MPa
-    density: float  # Density in kg/m³
-    elasticity: float  # Young's modulus in GPa
-    
-    def __str__(self):
-        return f"Material(strength={self.strength}, density={self.density}, elasticity={self.elasticity})"
 
 
 class TrussElement:
